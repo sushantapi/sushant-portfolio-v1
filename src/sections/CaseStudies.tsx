@@ -10,7 +10,7 @@ export function CaseStudies() {
   return (
     <section id="projects" className="section-pad border-t border-slate-200">
       <div className="section-shell">
-        <SectionHeading eyebrow="Selected work" title="Featured Professional Projects" description="Three resume-backed backend projects that show enterprise development, modernization, security, persistence, testing, and production support." />
+        <SectionHeading eyebrow="Selected work" title="Featured Projects" description="A personal product alongside resume-backed enterprise projects in backend development, modernization, security, persistence, and production support." />
         <div className="grid gap-5 lg:grid-cols-3">
           {caseStudies.map((item, index) => (
             <Reveal key={item.id} delay={index * 90} className="h-full">
@@ -32,9 +32,15 @@ export function CaseStudies() {
                 </div>
 
                 <div className="mt-auto pt-6">
-                  <button type="button" onClick={() => setSelected(item)} className="w-full rounded-lg border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-100">
-                    View Case Study <span className="cta-arrow" aria-hidden="true">→</span>
-                  </button>
+                  {item.id === 'applymate-ai' ? (
+                    <a href="/projects/applymate-ai" className="block w-full rounded-lg border border-blue-200 bg-blue-50 px-4 py-2.5 text-center text-sm font-semibold text-blue-700 transition hover:bg-blue-100">
+                      Explore Product <span className="cta-arrow" aria-hidden="true">→</span>
+                    </a>
+                  ) : (
+                    <button type="button" onClick={() => setSelected(item)} className="w-full rounded-lg border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-100">
+                      View Case Study <span className="cta-arrow" aria-hidden="true">→</span>
+                    </button>
+                  )}
                 </div>
               </article>
             </Reveal>

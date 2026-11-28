@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/projects/applymate-ai", "destination": "/" },
+    { "source": "/projects/applymate-ai/", "destination": "/" }
+  ]
+}
