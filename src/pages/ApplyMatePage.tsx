@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { ArchitectureDiagram } from '../components/ArchitectureDiagram'
 import { siteConfig } from '../data/site'
 
@@ -103,12 +103,30 @@ export function ApplyMatePage() {
 function Principle({ title, text }: { title: string; text: string }) { return <article className="border-l-2 border-blue-500 pl-4"><h3 className="font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{text}</p></article> }
 
 function WorkspacePreview() {
+  const [draft, setDraft] = useState('With my experience building Java and Spring Boot APIs, I have worked on REST services and PostgreSQL-backed workflows. I would be glad to discuss how I can contribute to Northstar Labs.')
+  const [version, setVersion] = useState(2)
+  const [editing, setEditing] = useState(false)
+  const [approved, setApproved] = useState(false)
+
+  function saveDraft() {
+    setVersion(current => current + 1)
+    setEditing(false)
+    setApproved(false)
+  }
+
+  function resetPreview() {
+    setDraft('With my experience building Java and Spring Boot APIs, I have worked on REST services and PostgreSQL-backed workflows. I would be glad to discuss how I can contribute to Northstar Labs.')
+    setVersion(2)
+    setEditing(false)
+    setApproved(false)
+  }
+
   return <div className="relative rounded-2xl border border-white/15 bg-slate-900/80 p-3 shadow-2xl shadow-blue-950/60">
-    <div className="flex items-center justify-between border-b border-white/10 px-3 pb-3"><div className="flex items-center gap-2 text-xs font-semibold"><span className="grid h-6 w-6 place-items-center rounded-md bg-blue-500 text-white">a</span> ApplyMate <span className="text-slate-500">/</span> Applications</div><span className="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-2 py-1 text-[9px] text-emerald-300">PRIVATE WORKSPACE</span></div>
+    <div className="flex items-center justify-between border-b border-white/10 px-3 pb-3"><div className="flex items-center gap-2 text-xs font-semibold"><span className="grid h-6 w-6 place-items-center rounded-md bg-blue-500 text-white">a</span> ApplyMate <span className="text-slate-500">/</span> Applications</div><span className="rounded-full border border-blue-300/25 bg-blue-300/10 px-2 py-1 text-[9px] text-blue-200">SYNTHETIC DEMO</span></div>
     <div className="grid gap-3 p-2 sm:grid-cols-[.75fr_1.25fr]">
-      <div className="space-y-3 rounded-xl bg-white/[.04] p-4"><p className="text-[9px] font-bold tracking-[.15em] text-slate-400">YOUR PIPELINE</p>{[['01','Profile ready'],['02','Job match reviewed'],['03','Draft approved']].map(([n,t]) => <div key={n} className="flex items-center gap-2 text-xs text-slate-200"><span className="grid h-6 w-6 place-items-center rounded-full bg-blue-400/15 text-[9px] text-blue-200">{n}</span>{t}</div>)}<div className="mt-5 rounded-lg border border-white/10 bg-white/[.03] p-3"><p className="text-[9px] text-slate-400">CANDIDATE CONTROL</p><p className="mt-2 text-xs leading-5 text-slate-200">Review every application before you submit.</p></div></div>
-      <div className="space-y-3 rounded-xl bg-white/[.04] p-4"><div className="flex justify-between"><div><p className="text-[9px] font-bold tracking-[.14em] text-slate-400">APPLICATION REVIEW</p><h3 className="mt-2 text-sm font-semibold">Java Backend Developer</h3></div><span className="h-fit rounded-full bg-emerald-400/10 px-2 py-1 text-[9px] text-emerald-300">GOOD MATCH</span></div><p className="text-[10px] text-slate-400">Northstar Labs · Remote · Full time</p><div className="rounded-lg border border-white/10 bg-slate-950/50 p-3"><div className="flex justify-between text-[9px] text-slate-400"><span>Application draft</span><span>Version 2</span></div><div className="mt-3 h-1.5 rounded-full bg-slate-700"><div className="h-1.5 w-3/4 rounded-full bg-blue-400" /></div><p className="mt-3 text-[10px] leading-5 text-slate-300">Review the tailored details. Your approval applies to this version.</p></div><div className="flex gap-2"><span className="rounded-md bg-blue-500 px-3 py-2 text-[9px] font-semibold text-white">Approve version</span><span className="rounded-md border border-white/15 px-3 py-2 text-[9px] text-slate-300">Edit draft</span></div></div>
+      <div className="space-y-3 rounded-xl bg-white/[.04] p-4"><p className="text-[9px] font-bold tracking-[.15em] text-slate-400">SAMPLE PIPELINE</p>{[['01','Profile ready'],['02','Job match reviewed'],['03',approved ? `Version ${version} approved` : 'Draft ready']].map(([n,t]) => <div key={n} className="flex items-center gap-2 text-xs text-slate-200"><span className="grid h-6 w-6 place-items-center rounded-full bg-blue-400/15 text-[9px] text-blue-200">{n}</span>{t}</div>)}<div className="mt-5 rounded-lg border border-white/10 bg-white/[.03] p-3"><p className="text-[9px] text-slate-400">CANDIDATE CONTROL</p><p className="mt-2 text-xs leading-5 text-slate-200">Review every application before you submit.</p></div></div>
+      <div className="space-y-3 rounded-xl bg-white/[.04] p-4"><div className="flex justify-between"><div><p className="text-[9px] font-bold tracking-[.14em] text-slate-400">APPLICATION REVIEW</p><h3 className="mt-2 text-sm font-semibold">Java Backend Developer</h3></div><span className="h-fit rounded-full bg-emerald-400/10 px-2 py-1 text-[9px] text-emerald-300">GOOD MATCH</span></div><p className="text-[10px] text-slate-400">Northstar Labs · Remote · Full time</p><div className="rounded-lg border border-white/10 bg-slate-950/50 p-3"><div className="flex justify-between text-[9px] text-slate-400"><span>Sample application draft</span><span>Version {version}</span></div>{editing ? <label className="mt-3 block text-[10px] text-slate-400">Draft text<textarea className="mt-2 min-h-24 w-full resize-y rounded-md border border-white/15 bg-slate-900 p-2 text-[10px] leading-5 text-slate-100 outline-none focus:border-blue-400" value={draft} onChange={event => { setDraft(event.target.value); setApproved(false) }} /></label> : <p className="mt-3 text-[10px] leading-5 text-slate-300">{draft}</p>}<p className="mt-3 text-[10px] leading-5 text-slate-400">Approval applies only to the version you reviewed.</p></div><div className="flex flex-wrap gap-2"><button type="button" onClick={() => editing ? saveDraft() : setEditing(true)} className="rounded-md border border-white/15 px-3 py-2 text-[9px] font-semibold text-slate-200 hover:bg-white/10">{editing ? 'Save draft' : 'Edit draft'}</button><button type="button" onClick={() => setApproved(true)} disabled={editing || approved} className="rounded-md bg-blue-500 px-3 py-2 text-[9px] font-semibold text-white hover:bg-blue-400 disabled:cursor-default disabled:opacity-60">{approved ? `Approved · v${version}` : `Approve v${version}`}</button>{approved && <p className="self-center text-[10px] text-emerald-300" role="status">Sample version {version} approved.</p>}</div></div>
     </div>
-    <p className="px-3 pb-2 text-[9px] text-slate-500">Illustrative preview · Synthetic role and company names</p>
+    <div className="flex items-center justify-between gap-3 px-3 pb-2"><p className="text-[9px] leading-4 text-slate-500">Interactive illustration · All sample changes stay in this browser and are not sent to an API.</p><button type="button" onClick={resetPreview} className="shrink-0 text-[9px] text-slate-400 underline decoration-white/20 underline-offset-2 hover:text-white">Reset</button></div>
   </div>
 }
