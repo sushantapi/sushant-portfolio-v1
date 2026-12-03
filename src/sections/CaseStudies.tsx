@@ -10,7 +10,12 @@ export function CaseStudies() {
   return (
     <section id="projects" className="section-pad border-t border-slate-200">
       <div className="section-shell">
-        <SectionHeading eyebrow="Selected work" title="Featured Projects" description="A personal product alongside resume-backed enterprise projects in backend development, modernization, security, persistence, and production support." />
+        <SectionHeading eyebrow="Selected work" title="Featured Projects" description="Explore professional case studies, a personal backend product, and public source code." />
+        <p className="mb-5 text-sm text-slate-600">
+          Public backend code: <a className="font-semibold text-blue-700 underline" href="https://github.com/sushantapi/ums-iam-platform">UMS IAM + HRMS</a>
+          {' · '}
+          <a className="font-semibold text-blue-700 underline" href="https://github.com/sushantapi/school-management-system-erp-backend">School ERP</a>
+        </p>
         <div className="grid gap-5 lg:grid-cols-3">
           {caseStudies.map((item, index) => (
             <Reveal key={item.id} delay={index * 90} className="h-full">

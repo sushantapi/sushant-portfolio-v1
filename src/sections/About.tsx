@@ -20,9 +20,9 @@ export function About() {
         <div className="grid gap-10 lg:grid-cols-[1.15fr_.85fr]">
           <Reveal>
             <div className="space-y-5 text-base leading-8 text-slate-600 sm:text-lg">
-              <p>I'm a Java Backend Developer with 4.5 years of experience building and supporting enterprise backend applications across accessibility SaaS, health insurance, and B2B e-commerce domains.</p>
+              <p>I'm a Java Backend Developer with about 3 years of experience building and supporting Spring Boot services and REST APIs for accessibility and health insurance applications.</p>
               <p>My hands-on experience includes Java 8/17/21, Spring Boot, REST APIs, microservices, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, MySQL, and Oracle. I have worked on authentication and authorization, persistence, asynchronous workflows, automated testing, production troubleshooting, and backend modernization.</p>
-              <p>I'm targeting Senior Java Backend roles focused on hands-on development, reliability, code quality, and maintainable delivery.</p>
+              <p>I'm open to Java Backend Developer roles in Chennai, Bengaluru, and remotely.</p>
             </div>
           </Reveal>
           <Reveal delay={120}>

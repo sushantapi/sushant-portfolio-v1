@@ -27,9 +27,9 @@ export function Hero() {
         </div>
 
         <div className="hero-enter hero-delay-5 mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-semibold text-slate-700" aria-label="Experience and target role">
-          <span>4.5 Years Experience</span>
+          <span>About 3 Years of Experience</span>
           <span className="text-slate-300" aria-hidden="true">·</span>
-          <span className="text-blue-700">Targeting Senior Java Backend Roles</span>
+          <span className="text-blue-700">Open to Java Backend Roles</span>
         </div>
 
         <div className="hero-enter hero-delay-6 mt-8 flex flex-wrap gap-3">
@@ -47,7 +47,6 @@ export function Hero() {
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-600">Backend Engineering</p>
             <p className="mt-1 text-sm text-slate-600">Hands-on professional focus</p>
           </div>
-          <span className="rounded-full border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs text-blue-700">4.5 yrs</span>
         </div>
         <div className="mt-5 space-y-3 font-mono text-xs sm:text-sm">
           {backendFocus.map(([step, title, detail], index) => (
