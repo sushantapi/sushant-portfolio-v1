@@ -37,7 +37,7 @@ export function ApplyMatePage() {
         <a href="/" className="text-sm font-semibold text-slate-800">Sushant Kumar <span className="ml-2 text-slate-400">/ Product case study</span></a>
         <div className="flex items-center gap-3">
           <a className="hidden text-sm text-slate-600 hover:text-blue-700 sm:inline" href="/">Portfolio home</a>
-            <a className="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-700" href="https://github.com/sushantapi/applymate-ai" target="_blank" rel="noreferrer">GitHub source · private ↗</a>
+
         </div>
       </div>
     </header>
@@ -50,7 +50,7 @@ export function ApplyMatePage() {
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-300">ApplyMate AI brings job discovery, evidence-based matching, application drafts, candidate approval, and follow-up tracking into one workspace.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             {demoUrl ? <a className="rounded-lg bg-blue-500 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-400" href={demoUrl} target="_blank" rel="noreferrer">Open live demo ↗</a> : <span className="rounded-lg border border-white/20 bg-white/5 px-5 py-3 text-sm text-slate-300">Live demo deployment in progress</span>}
-            <a className="rounded-lg border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10" href="https://github.com/sushantapi/applymate-ai" target="_blank" rel="noreferrer">GitHub source · private ↗</a>
+
           </div>
           <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-400"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>React + TypeScript</span></div>
         </div>
@@ -95,7 +95,7 @@ export function ApplyMatePage() {
     </section>
 
     <footer className="mx-auto flex max-w-6xl flex-col justify-between gap-4 px-5 py-8 text-sm text-slate-500 sm:flex-row sm:items-center">
-      <span>Designed and built by {siteConfig.name}</span><div className="flex gap-5"><a className="hover:text-blue-700" href="/">Portfolio</a><a className="hover:text-blue-700" href={siteConfig.github} target="_blank" rel="noreferrer">GitHub profile</a><a className="hover:text-blue-700" href="https://github.com/sushantapi/applymate-ai" target="_blank" rel="noreferrer">ApplyMate repository ↗</a></div>
+      <span>Designed and built by {siteConfig.name}</span><div className="flex gap-5"><a className="hover:text-blue-700" href="/">Portfolio</a><a className="hover:text-blue-700" href={siteConfig.github} target="_blank" rel="noreferrer">GitHub profile</a></div>
     </footer>
   </main>
 }

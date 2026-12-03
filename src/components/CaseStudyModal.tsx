@@ -59,8 +59,8 @@ export function CaseStudyModal({ caseStudy, onClose }: Props) {
               </p>
           )}
 
-          <Detail title="Engineering Context" text={caseStudy.problem} />
-          <Detail title="Backend Approach" text={caseStudy.approach} />
+          {caseStudy.problem && <Detail title="Engineering Context" text={caseStudy.problem} />}
+          {caseStudy.approach && <Detail title="Backend Approach" text={caseStudy.approach} />}
 
           <section>
             <h4 className="text-sm font-semibold text-slate-900">Selected Engineering Work</h4>
@@ -69,12 +69,12 @@ export function CaseStudyModal({ caseStudy, onClose }: Props) {
             </ul>
           </section>
 
-          <section>
+          {caseStudy.architectureDiagram && caseStudy.architecture && <section>
             <h4 className="text-sm font-semibold text-slate-900">Backend Architecture</h4>
             <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-6">
               <ArchitectureDiagram rows={caseStudy.architectureDiagram} ariaLabel={caseStudy.architecture} />
             </div>
-          </section>
+          </section>}
 
           <section>
             <h4 className="text-sm font-semibold text-slate-900">Technologies</h4>
@@ -83,8 +83,8 @@ export function CaseStudyModal({ caseStudy, onClose }: Props) {
             </div>
           </section>
 
-          <Detail title="My Contribution" text={caseStudy.contribution} />
-          <Detail title="Outcome" text={caseStudy.outcome} />
+          {caseStudy.contribution && <Detail title="My Contribution" text={caseStudy.contribution} />}
+          {caseStudy.outcome && <Detail title="Outcome" text={caseStudy.outcome} />}
         </div>
       </dialog>
   )

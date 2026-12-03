@@ -127,9 +127,7 @@ export function Contact() {
                     <a href={siteConfig.phoneHref} className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Call {siteConfig.phone}</a>
                     <a href={siteConfig.linkedin} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">LinkedIn</a>
                     <a href={siteConfig.github} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">GitHub</a>
-                    {siteConfig.resumeAvailable && (
-                        <a href={siteConfig.resumeUrl} download className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Download Resume</a>
-                    )}
+                    <a href={siteConfig.resumeUrl} download className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Resume (PDF)</a>
                   </div>
                 </div>
               </div>

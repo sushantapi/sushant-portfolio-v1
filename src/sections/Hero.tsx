@@ -19,25 +19,16 @@ export function Hero() {
         <p className="hero-enter hero-delay-3 mt-5 max-w-3xl text-xl font-medium leading-8 text-slate-700 sm:text-2xl sm:leading-9">
           I build secure REST APIs, Spring Boot microservices, and reliable backend systems for enterprise applications.
         </p>
-        <div className="hero-enter hero-delay-4 mt-5 max-w-2xl">
-          <div className="text-xs font-bold uppercase tracking-[0.14em] text-blue-600">Core Focus</div>
-          <p className="mt-2 text-base leading-8 text-slate-600 sm:text-lg">
-            Java · Spring Boot · REST APIs · Microservices · Spring Security · JPA/Hibernate
-          </p>
-        </div>
-
-        <div className="hero-enter hero-delay-5 mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-semibold text-slate-700" aria-label="Experience and target role">
-          <span>About 3 Years of Experience</span>
-          <span className="text-slate-300" aria-hidden="true">·</span>
-          <span className="text-blue-700">Open to Java Backend Roles</span>
-        </div>
+        <p className="hero-enter hero-delay-4 mt-5 text-base font-semibold text-slate-700">{siteConfig.headline}</p>
 
         <div className="hero-enter hero-delay-6 mt-8 flex flex-wrap gap-3">
           <a href="#projects" className="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700">View Professional Work <span className="cta-arrow" aria-hidden="true">→</span></a>
           <a href="#contact" className="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Contact Me <span className="cta-arrow" aria-hidden="true">→</span></a>
-          {siteConfig.resumeAvailable && (
-            <a href={siteConfig.resumeUrl} className="px-2 py-3 text-sm font-medium text-slate-600 underline decoration-slate-300 underline-offset-4 hover:text-slate-950">Download Resume</a>
-          )}
+        </div>
+
+        <div id="resume" className="mt-4 flex scroll-mt-24 flex-wrap gap-3" aria-label="Resume downloads">
+          <a href={siteConfig.resumeUrl} download className="px-2 py-3 text-sm font-medium text-slate-600 underline">Resume (PDF)</a>
+          <a href={siteConfig.resumeDocxUrl} download className="px-2 py-3 text-sm font-medium text-slate-600 underline">Resume (DOCX)</a>
         </div>
       </div>
 

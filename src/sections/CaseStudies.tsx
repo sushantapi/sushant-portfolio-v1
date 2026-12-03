@@ -22,7 +22,6 @@ export function CaseStudies() {
               <article className="interactive-card card flex h-full flex-col p-5 sm:p-6">
                 <div className="flex items-start justify-between gap-4">
                   <div className="text-xs font-semibold text-blue-600">{item.label}</div>
-                  <div className="text-xs font-bold uppercase tracking-[0.16em] text-slate-400">0{index + 1}</div>
                 </div>
                 <h3 className="mt-3 text-xl font-semibold tracking-tight text-slate-900">{item.name}</h3>
                 <p className="mt-3 text-[0.93rem] leading-7 text-slate-600">{item.cardDescription}</p>

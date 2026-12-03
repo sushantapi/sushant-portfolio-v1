@@ -1,34 +1,51 @@
 export const skillGroups = [
   {
-    title: 'Backend Development',
-    items: ['Java 8/17/21', 'Spring Boot', 'Spring MVC', 'REST APIs', 'Microservices'],
+    "title": "Languages & frameworks",
+    "items": [
+      "Java 7, 8, 17, 21",
+      "Multithreading",
+      "Spring Framework",
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Web",
+      "Spring Cloud"
+    ]
   },
   {
-    title: 'Persistence',
-    items: ['Spring Data JPA', 'Hibernate', 'PostgreSQL', 'MySQL', 'Oracle', 'SQL', 'Flyway'],
+    "title": "APIs & persistence",
+    "items": [
+      "Microservices",
+      "REST APIs",
+      "JAX-RS",
+      "Spring Data JPA",
+      "Spring JDBC",
+      "Spring DAO",
+      "Hibernate"
+    ]
   },
   {
-    title: 'Security',
-    items: ['Spring Security', 'OAuth2', 'JWT', 'Keycloak', 'RBAC'],
+    "title": "Databases & messaging",
+    "items": [
+      "SQL",
+      "Oracle",
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "RabbitMQ"
+    ]
   },
   {
-    title: 'Testing & Delivery',
-    items: ['JUnit 5', 'Mockito', 'Testcontainers', 'Postman', 'Spotless', 'SonarLint', 'Maven', 'Git'],
-  },
-]
-
-export const additionalSkills = [
-  'RabbitMQ',
-  'Transactional Outbox',
-  'Multi-Tenancy',
-  'Eureka',
-  'GitHub',
-  'Pull Requests',
-  'Code Review',
-  'Agile',
-  'Production Support',
-  'Jsoup',
-  'Playwright',
-  'Selenium WebDriver',
-  'HTML / DOM Parsing',
+    "title": "Security, testing & tools",
+    "items": [
+      "Spring Security",
+      "JWT",
+      "JUnit 5",
+      "Mockito",
+      "Maven",
+      "Git and GitHub",
+      "Docker",
+      "Swagger",
+      "Flyway"
+    ]
+  }
 ]

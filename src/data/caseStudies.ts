@@ -4,18 +4,18 @@ export type CaseStudy = {
   id: string
   name: string
   label: string
-  description: string
+  description?: string
   cardDescription: string
-  contribution: string
+  contribution?: string
   cardContribution: string
   technologies: string[]
-  engineeringAreas: string[]
-  problem: string
-  approach: string
+  engineeringAreas?: string[]
+  problem?: string
+  approach?: string
   decisions: string[]
-  outcome: string
-  architecture: string
-  architectureDiagram: DiagramRow[]
+  outcome?: string
+  architecture?: string
+  architectureDiagram?: DiagramRow[]
   confidentialityNote?: string
 }
 
@@ -54,85 +54,75 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    id: 'aditya-birla-health-insurance',
-    name: 'One ABC Health Insurance',
-    label: 'GAVS Technologies Pvt. Ltd. · Client/Product: Aditya Birla Capital',
-    description: 'Enterprise backend development for health-insurance workflows using Spring Boot microservices, REST APIs, JPA/Hibernate persistence, validation, JSON processing, and relational database integrations.',
-    cardDescription: 'Enterprise backend development for policy, claims, customer servicing, digital buying, KYC, document upload, payment, and STP/NSTP workflows.',
-    contribution: 'Developed Spring Boot microservices and REST APIs, translated requirements into backend functionality, worked with JPA/Hibernate, MySQL, Oracle, Jackson JSON processing, validation, exception handling, production defects, and Agile release delivery.',
-    cardContribution: 'REST APIs, backend business logic, JPA/Hibernate persistence, validation, JSON processing, production defect resolution, and sprint delivery.',
-    technologies: ['Java', 'Spring Boot', 'REST APIs', 'JPA / Hibernate', 'MySQL', 'Oracle', 'Jackson', 'JSON', 'JUnit', 'Maven', 'Git'],
-    engineeringAreas: ['API Development', 'Persistence', 'Validation', 'Production Support'],
-    problem: 'Deliver reliable backend services for health-insurance customer, policy-servicing, claims-related, and digital buying workflows.',
-    approach: 'Implement Spring Boot microservices and REST APIs backed by JPA/Hibernate persistence, relational databases, request validation, structured exception handling, and JSON processing.',
-    decisions: [
-      'Translate policy management, claims processing, customer servicing, and digital buying requirements into REST endpoints.',
-      'Contribute to plan recommendation, quotation, proposal, KYC, document upload, payment, and STP/NSTP processing integrations.',
-      'Use JPA/Hibernate with MySQL and Oracle for application persistence.',
-      'Improve API reliability through request validation and centralized exception handling.',
+    "id": "website-accessibility-assessment",
+    "name": "Website Accessibility Assessment Platform",
+    "label": "KVAS Technologies",
+    "cardDescription": "Backend development for website accessibility assessment workflows.",
+    "cardContribution": "Developed and maintained Java and Spring Boot REST APIs and business logic for website accessibility assessments.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "Spring Data JPA",
+      "Hibernate",
+      "Relational Database"
     ],
-    outcome: 'Contributed to enterprise backend services supporting health-insurance customer and digital buying workflows while improving application stability through backend development and production support.',
-    architecture: 'Client Journeys → Spring Boot Microservices → REST APIs → JPA / Hibernate → MySQL / Oracle',
-    architectureDiagram: [
-      [{ label: 'Client Journeys', sublabel: 'Policy, claims, digital buying' }],
-      [{ label: 'Spring Boot Microservices', sublabel: 'Business logic & orchestration' }],
-      [{ label: 'REST APIs', sublabel: 'Validation & exception handling' }],
-      [{ label: 'JPA / Hibernate', sublabel: 'ORM persistence layer' }],
-      [
-        { label: 'MySQL', sublabel: 'Application data' },
-        { label: 'Oracle', sublabel: 'Enterprise data' },
-      ],
-    ],
+    "decisions": [
+      "Developed and maintained Java and Spring Boot REST APIs and business logic for website accessibility assessments.",
+      "Managed assessment data and workflows in a relational database using Spring Data JPA and Hibernate.",
+      "Collaborated with frontend and QA on API integration, testing, debugging, and V1 release support."
+    ]
   },
   {
-    id: 'olam-ecommerce-modernization',
-    name: 'Olam B2B E-commerce Migration',
-    label: 'Client: Olam Group',
-    description: 'Backend modernization of a B2B e-commerce application, moving legacy Hybris and Spring components toward Spring Boot microservices.',
-    cardDescription: 'Enterprise backend modernization involving migration from legacy Hybris/traditional Spring components toward Spring Boot microservices.',
-    contribution: 'Contributed to the migration of backend functionality toward Spring Boot services and worked on REST API integration and Oracle-backed persistence.',
-    cardContribution: 'Spring Boot migration, REST API integration, and Oracle-backed persistence.',
-    technologies: ['Java', 'Spring Boot', 'REST APIs', 'Hibernate', 'Oracle', 'Spring', 'Maven', 'JUnit', 'Git'],
-    engineeringAreas: ['Modernization', 'REST APIs', 'Persistence', 'Production Support'],
-    problem: 'Modernize and maintain a B2B e-commerce backend while moving functionality away from legacy Hybris and traditional Spring components.',
-    approach: 'Develop Java backend modules and REST APIs, contribute to Spring Boot migration work, use Hibernate with Oracle for persistence, and support application quality through testing and reviews.',
-    decisions: [
-      'Translate business requirements into backend modules and maintainable business logic.',
-      'Contribute to migration of backend functionality toward Spring Boot services.',
-      'Use Hibernate and Oracle for enterprise application data access.',
+    "id": "olam-ecommerce-modernization",
+    "name": "Olam B2B E-commerce",
+    "label": "KVAS Technologies · Client: Olam Group",
+    "cardDescription": "Backend development and migration of a B2B e-commerce application, including modernization of a legacy Hybris/Spring application.",
+    "cardContribution": "Maintained backend components, business logic, and REST APIs using Java 7 and Spring (Spring Web and Spring MVC).",
+    "technologies": [
+      "Java 7",
+      "Java 8",
+      "Spring",
+      "Spring Web",
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Cloud",
+      "Spring JDBC",
+      "Spring DAO",
+      "Hibernate",
+      "REST APIs",
+      "JAX-RS",
+      "Oracle",
+      "SQL",
+      "Maven",
+      "Git",
+      "Multithreading"
     ],
-    outcome: 'Contributed to modernization and maintenance of a B2B e-commerce backend while supporting migration, feature development, testing, defect resolution, and production stability.',
-    architecture: 'B2B Application → Java / Spring Boot Services → REST APIs → Hibernate → Oracle',
-    architectureDiagram: [
-      [{ label: 'B2B Application', sublabel: 'Buyer / seller portal' }],
-      [{ label: 'Java / Spring Boot Services', sublabel: 'Modernized from legacy Hybris' }],
-      [{ label: 'REST APIs', sublabel: 'Business modules & logic' }],
-      [{ label: 'Hibernate', sublabel: 'ORM persistence layer' }],
-      [{ label: 'Oracle', sublabel: 'Enterprise database' }],
-    ],
+    "decisions": [
+      "Maintained backend components, business logic, and REST APIs using Java 7 and Spring (Spring Web and Spring MVC).",
+      "Migrated legacy Hybris/Spring components to Java 8 and Spring Boot. Used REST APIs, JAX-RS, and Spring Cloud for service development and integration.",
+      "Used Spring JDBC, Spring DAO, Hibernate, Oracle, and SQL for persistence. Managed builds with Maven and version control with Git, and used Java multithreading where required."
+    ]
   },
   {
-    id: 'olam-ecommerce-development',
-    name: 'Olam B2B E-commerce Development',
-    label: 'Client: Olam Group',
-    description: 'Java backend development for a B2B e-commerce application.',
-    cardDescription: 'Backend modules and business logic for a B2B e-commerce application, using Spring, REST APIs, Hibernate, and Oracle.',
-    contribution: 'Developed Java backend functionality and REST APIs, implemented business logic and Hibernate persistence with Oracle, and supported unit testing and defect resolution.',
-    cardContribution: 'Java business logic, REST API development, Hibernate and Oracle integration, and testing.',
-    technologies: ['Java', 'Spring', 'Spring Boot', 'REST APIs', 'Hibernate', 'Oracle'],
-    engineeringAreas: ['Backend Development', 'API Development', 'Persistence', 'Testing'],
-    problem: 'Implement backend functionality for B2B e-commerce workflows.',
-    approach: 'Expose backend operations via REST APIs and persist application data with Hibernate and Oracle.',
-    decisions: [
-      'Implement business logic in Java and Spring backend modules.',
-      'Use REST APIs for backend integration and Hibernate for relational persistence.',
+    "id": "aditya-birla-health-insurance",
+    "name": "One ABC Health Insurance",
+    "label": "GAVS Technologies Pvt. Ltd. · Client/Product: Aditya Birla Capital",
+    "cardDescription": "Backend development for a digital health insurance application.",
+    "cardContribution": "Worked on Java and Spring Boot services and REST APIs supporting digital health insurance workflows.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "JPA",
+      "Hibernate",
+      "MySQL",
+      "Oracle"
     ],
-    outcome: 'Contributed backend functionality and supported testing and defect resolution.',
-    architecture: 'REST APIs → Java / Spring Backend → Hibernate → Oracle',
-    architectureDiagram: [
-      [{ label: 'REST APIs' }],
-      [{ label: 'Java / Spring Backend', sublabel: 'Business logic' }],
-      [{ label: 'Hibernate / Oracle', sublabel: 'Relational persistence' }],
-    ],
+    "decisions": [
+      "Worked on Java and Spring Boot services and REST APIs supporting digital health insurance workflows.",
+      "Implemented request validation, exception handling, and JSON processing. Used JPA and Hibernate for persistence with MySQL and Oracle.",
+      "Investigated defects and collaborated with development, QA, and business teams during Agile sprints and releases."
+    ]
   },
 ]

@@ -11,15 +11,15 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    company: 'KVAS Technologies / Brahos Vazoo Technologies',
+    company: 'KVAS Technologies',
     current: true,
     role: 'Software Engineer',
     location: 'Chennai',
     period: 'September 2024 – Present',
-    summary: 'Develop and maintain Java and Spring Boot REST APIs and business logic for website accessibility assessment.',
+    summary: 'Backend development for the Website Accessibility Assessment Platform and Olam B2B E-commerce.',
     bullets: [
-      'Used Spring Data JPA and Hibernate to persist application data for assessment workflows.',
-      'Collaborated with frontend and QA on API integration, testing, debugging, and the V1 release.',
+      'Developed accessibility assessment APIs, persisted assessment data using Spring Data JPA and Hibernate, and helped support the V1 release.',
+      'Maintained Java 7 and Spring e-commerce components and helped migrate legacy Hybris/Spring components to Java 8 and Spring Boot.',
     ],
     tags: ['Java', 'Spring Boot', 'REST APIs', 'JPA / Hibernate'],
   },
@@ -35,11 +35,10 @@ export const experience: ExperienceItem[] = [
     role: 'Engineer',
     location: 'Chennai',
     period: 'July 2023 – April 2024',
-    summary: 'Developed Java and Spring Boot microservices and REST APIs for One ABC Health Insurance (client/product: Aditya Birla Capital).',
+    summary: 'Worked on Java and Spring Boot services and REST APIs for One ABC Health Insurance (client/product: Aditya Birla Capital).',
     bullets: [
-      'Contributed to plan recommendation, quotation, proposal, KYC, document upload, payment, and STP/NSTP processing integrations.',
-      'Improved API reliability through request validation, centralized exception handling, Jackson JSON processing, and JPA/Hibernate persistence.',
-      'Worked with MySQL and Oracle, resolved production defects, and supported Agile sprint and release commitments.',
+      'Implemented request validation, exception handling, and JSON processing. Used JPA and Hibernate for persistence with MySQL and Oracle.',
+      'Investigated defects and collaborated with development, QA, and business teams during Agile sprints and releases.',
     ],
     tags: ['Spring Boot', 'REST APIs', 'JPA / Hibernate', 'Oracle'],
   },
